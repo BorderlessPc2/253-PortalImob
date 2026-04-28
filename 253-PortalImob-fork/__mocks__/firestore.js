@@ -1,0 +1,16 @@
+module.exports = {
+  getFirestore: jest.fn(),
+  collection: jest.fn(),
+  doc: jest.fn(),
+  setDoc: jest.fn(() => Promise.resolve()),
+  getDoc: jest.fn(() => Promise.resolve({ exists: () => true, data: () => ({}) })),
+  updateDoc: jest.fn(() => Promise.resolve()),
+  deleteDoc: jest.fn(() => Promise.resolve()),
+  getDocs: jest.fn(() => Promise.resolve({ docs: [] })),
+  query: jest.fn(),
+  where: jest.fn(),
+  orderBy: jest.fn(),
+  limit: jest.fn(),
+  serverTimestamp: jest.fn(() => new Date()),
+  addDoc: jest.fn(() => Promise.resolve({ id: 'test-id' })),
+};

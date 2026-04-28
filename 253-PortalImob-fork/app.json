@@ -1,0 +1,59 @@
+{
+    "expo": {
+    "name": "253-portalimob",
+    "slug": "253-portalimob",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/logo-acessus.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "scheme": "portalimob",
+    "splash": {
+      "image": "./assets/images/01.1.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#4B83FF"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSCameraUsageDescription": "Este app precisa acessar sua câmera para tirar fotos dos imóveis.",
+        "NSPhotoLibraryUsageDescription": "Este app precisa acessar sua galeria para selecionar fotos dos imóveis.",
+        "NSLocationWhenInUseUsageDescription": "Este app precisa acessar sua localização para mostrar imóveis próximos a você.",
+        "NSUserNotificationsUsageDescription": "Este app precisa enviar notificações para alertá-lo sobre novos imóveis que correspondem ao seu perfil."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/logo-acessus.png",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true,
+      "predictiveBackGestureEnabled": false,
+      "package": "com.portalimob",
+      "permissions": [
+        "CAMERA",
+        "READ_EXTERNAL_STORAGE",
+        "WRITE_EXTERNAL_STORAGE",
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION",
+        "RECEIVE_BOOT_COMPLETED",
+        "VIBRATE"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "f7201959-af8a-4b49-8019-ac8694fa2ccb"
+      }
+    },
+    "owner": "borderlesspc5",
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "updates": {
+      "url": "https://u.expo.dev/f7201959-af8a-4b49-8019-ac8694fa2ccb"
+    }
+  }
+}
